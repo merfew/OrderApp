@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Project</string>
+
+    <!-- Тексты для уведомлений авторизации -->
+    <string name="notification_login_title">Успешный вход</string>
+    <string name="notification_login_text">Добро пожаловать в приложение!</string>
+    <string name="notification_login_big_text">Вы успешно вошли в свой аккаунт. Теперь вы можете пользоваться всеми функциями приложения: просматривать товары, добавлять их в корзину и оформлять заказы.</string>
+    <string name="notification_login_big_title">Добро пожаловать!</string>
+    <string name="notification_login_summary">Сессия активна</string>
+    <string name="notification_login_subtext">Авторизация</string>
+
+    <!-- Тексты для уведомлений регистрации -->
+    <string name="notification_register_title">Регистрация успешна</string>
+    <string name="notification_register_text">Аккаунт создан</string>
+    <string name="notification_register_big_text">Вы успешно зарегистрировались в приложении. На ваш email отправлено письмо для подтверждения. После подтверждения email вы получите полный доступ ко всем функциям.</string>
+    <string name="notification_register_big_title">Добро пожаловать в наше сообщество!</string>
+    <string name="notification_register_summary">Новый пользователь</string>
+    <string name="notification_register_subtext">Регистрация</string>
+
+    <!-- Тексты для приветственного уведомления -->
+    <string name="notification_welcome_title">С возвращением!</string>
+    <string name="notification_welcome_text">Рады снова видеть вас</string>
+    <string name="notification_welcome_big_text">Мы рады, что вы снова с нами. Проверьте новые товары и акции в нашем приложении. У нас много интересного для вас!</string>
+    <string name="notification_welcome_big_title">Добро пожаловать обратно</string>
+    <string name="notification_welcome_summary">Автоматический вход</string>
+    <string name="notification_welcome_subtext">Приветствие</string>
+
+    <!-- Тексты для канала уведомлений -->
+    <string name="channel_name">Уведомления приложения</string>
+    <string name="channel_description">Канал для уведомлений о входе, регистрации и других событиях</string>
+
+    <!-- Тексты для разрешений -->
+    <string name="permission_rationale">Для отправки уведомлений о входе и регистрации нужно разрешение</string>
+    <string name="permission_granted">Разрешение предоставлено!</string>
+    <string name="permission_denied">Разрешение на уведомления отклонено</string>
+    <string name="notification_sent">Уведомление отправлено!</string>
+    <string name="notifications_disabled">Уведомления отключены для этого приложения</string>
+</resources>
